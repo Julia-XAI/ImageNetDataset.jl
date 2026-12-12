@@ -1,6 +1,4 @@
-# Shared code-quality (Aqua.jl), type-stability (JET.jl) and import-hygiene
-# (ExplicitImports.jl) checks.
-# Kept consistent across the Julia-XAI packages — see REFACTOR.md.
+# Shared code-quality (Aqua.jl), type-stability (JET.jl) and import-hygiene (ExplicitImports.jl) checks.
 using ImageNetDataset
 using Test
 using Aqua
